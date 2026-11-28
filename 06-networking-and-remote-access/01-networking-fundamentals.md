@@ -127,7 +127,7 @@ Continue to [Network Inspection and Connectivity](02-network-inspection-and-conn
 
 ## 9. References
 
-- [Ubuntu Server — Introduction to networking](https://ubuntu.com/server/docs/explanation/networking/introduction-to-networking/)
+- [Ubuntu Server — Introduction to networking](https://ubuntu.com/server/docs/introduction-to-networking/)
 - [Ubuntu Server — Networking key concepts](https://ubuntu.com/server/docs/explanation/networking/networking-key-concepts/)
 - [Ubuntu Server — Configuring networks](https://ubuntu.com/server/docs/how-to/networking/)
 - [iproute2 — ip manual](https://man7.org/linux/man-pages/man8/ip.8.html)
