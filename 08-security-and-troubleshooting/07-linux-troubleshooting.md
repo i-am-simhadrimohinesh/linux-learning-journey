@@ -197,7 +197,7 @@ A strong answer avoids deleting arbitrary files or restarting services before un
 
 ## 8. Next Step
 
-Level 08 is complete. Continue to [Level 09 — Kernel, Boot and Virtualization](../09-kernel-boot-and-virtualization/01-kernel-fundamentals.md).
+Level 08 is complete. Continue to [Level 09 — Kernel, Boot and Virtualization](../09-kernel-boot-and-virtualization/01-linux-boot-process.md).
 
 ## 9. References
 
