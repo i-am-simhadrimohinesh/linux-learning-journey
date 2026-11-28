@@ -110,7 +110,7 @@ Write down the archive command and the checksum command you used.
 
 ## 8. Next Step
 
-Level 03 is complete. Continue to [Level 04 — Users, Processes and Software](../04-users-processes-and-software/01-users-and-account-management.md) when that lesson is published.
+Level 03 is complete. Continue to [Level 04 — Users, Processes and Software](../04-users-processes-and-software/01-users-and-account-management.md).
 
 ## 9. References
 
