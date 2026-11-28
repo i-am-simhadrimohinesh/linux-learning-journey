@@ -74,7 +74,7 @@ Write a short setup note for yourself containing:
 
 ## 8. Next Step
 
-Level 01 is complete. Continue to [Level 02 — Command Line and Filesystem](../02-command-line-and-filesystem/01-terminal-shell-and-command-basics.md) when that lesson is published.
+Level 01 is complete. Continue to [Level 02 — Command Line and Filesystem](../02-command-line-and-filesystem/01-terminal-shell-and-command-basics.md).
 
 ## 9. References
 
