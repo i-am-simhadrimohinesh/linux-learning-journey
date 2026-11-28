@@ -136,7 +136,7 @@ Read the value with `read -r` and validate it before using it in arithmetic. For
 
 ~~~bash
 if [[ ! "$number" =~ ^[0-9]+$ ]]; then
-    printf 'Enter a non-negative whole number.\\n' >&2
+    printf 'Enter a non-negative whole number.\n' >&2
     exit 1
 fi
 ~~~
