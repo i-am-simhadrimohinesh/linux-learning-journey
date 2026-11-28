@@ -49,6 +49,6 @@ Use WSL, a virtual machine or a browser-based lab to get started. Use a disposab
 ## Progress
 - [x] Stage 2 — Core repository documentation
 - [x] Stage 3 — Learning lessons (Levels 01–09 published)
-- [ ] Stage 4 — Practical labs and projects (1 of 8 published)
+- [ ] Stage 4 — Practical labs and projects (2 of 8 published)
 
 See [ROADMAP.md](ROADMAP.md) for the complete sequence and [LINUX_RESOURCES.md](LINUX_RESOURCES.md) for carefully selected free resources.
