@@ -167,7 +167,7 @@ Do not schedule a script that changes or deletes important data.
 
 ## 8. Next Step
 
-Level 05 is complete. Continue to [Level 06 — Networking and Remote Access](../06-networking-and-remote-access/01-network-fundamentals.md).
+Level 05 is complete. Continue to [Level 06 — Networking and Remote Access](../06-networking-and-remote-access/01-networking-fundamentals.md).
 
 ## 9. References
 
