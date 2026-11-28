@@ -239,8 +239,8 @@ section "Service Manager"
 if command -v systemctl >/dev/null 2>&1; then
     SYSTEM_STATE=$(systemctl is-system-running 2>&1)
     case "$SYSTEM_STATE" in
-        active)
-            printf 'systemd state: active\n'
+        running|active)
+            printf 'systemd state: %s\n' "$SYSTEM_STATE"
             ;;
         degraded)
             printf 'WARNING: systemd is running in a degraded state.\n'
@@ -251,12 +251,12 @@ if command -v systemctl >/dev/null 2>&1; then
     esac
 
     case "$SYSTEM_STATE" in
-        active|degraded)
+        running|active|degraded)
             systemctl --failed --no-pager 2>&1 ||
                 printf 'Could not list failed units.\n'
             ;;
         *)
-            printf 'Failed-unit listing skipped because systemd is not fully active.\n'
+            printf 'Failed-unit listing skipped because systemd is not running normally.\n'
             ;;
     esac
 else
