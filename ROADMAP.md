@@ -244,7 +244,7 @@ Labs are created separately in the root-level labs directory. Complete each lab 
 | [x] | [05 — Network and Remote Access Lab](labs/05-network-and-remote-access.md) | Level 06 | Intermediate |
 | [x] | [06 — Automated Backup and Reporting](labs/06-automated-backup-and-reporting.md) | Levels 03, 05 and 07 | Intermediate |
 | [x] | [07 — Linux Server Health-check Utility](labs/07-linux-server-health-check.md) | Levels 05–08 | Advanced |
-| [ ] | [08 — Server Security and Troubleshooting Scenario](labs/08-server-security-and-troubleshooting.md) | Levels 04, 06, 07 and 08 | Advanced |
+| [x] | [08 — Server Security and Troubleshooting Scenario](labs/08-server-security-and-troubleshooting.md) | Levels 04, 06, 07 and 08 | Advanced |
 
 ## Completion standard
 
