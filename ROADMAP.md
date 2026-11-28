@@ -1,6 +1,6 @@
 # Linux Learning Roadmap
 
-A single prerequisite-based path from beginner foundations to advanced Linux fundamentals, with 59 focused lessons. Complete lessons in order unless a lesson explicitly says otherwise.
+A single prerequisite-based path from beginner foundations to advanced Linux fundamentals, with 54 focused lessons. Complete lessons in order unless a lesson explicitly says otherwise.
 
 ## How to use this roadmap
 
