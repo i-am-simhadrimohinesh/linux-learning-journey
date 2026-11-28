@@ -236,6 +236,7 @@ If you created the optional test account and group in your disposable VM, remove
 ~~~bash
 sudo userdel -r labuser1
 sudo groupdel labteam
+sudo rm /srv/permissions-lab/team-notes.txt
 sudo rmdir /srv/permissions-lab
 ~~~
 
