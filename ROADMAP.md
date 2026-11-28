@@ -109,16 +109,16 @@ This is a representative selection, not every available distribution. The lesson
 
 **Goal:** Understand identities, access control, running programs and software installation.
 
-**Prerequisites:** Levels 02 and 03.
+**Prerequisites:** Levels 02 and 03. Package management also builds on the distribution overview from Level 01.
 
 | Done | Lesson | What you will learn |
 |---|---|---|
-| [ ] | [01 — Users and Account Management](04-users-processes-and-software/01-users-and-account-management.md) | User accounts, UID, login identity, root, sudo and basic account management. |
-| [ ] | [02 — Groups and Membership](04-users-processes-and-software/02-groups-and-membership.md) | Why groups exist, GID, primary and supplementary groups, membership management. |
-| [ ] | [03 — Permissions and Ownership](04-users-processes-and-software/03-permissions-and-ownership.md) | Owner/group/others, read/write/execute, symbolic and numeric modes, ownership commands. |
-| [ ] | [04 — Processes and Monitoring](04-users-processes-and-software/04-processes-and-monitoring.md) | Process, PID/PPID, process states and basic process inspection. |
-| [ ] | [05 — Signals, Jobs and Priority](04-users-processes-and-software/05-signals-jobs-and-priority.md) | Signals, graceful termination, job control, background jobs and priorities. |
-| [ ] | [06 — Package Management](04-users-processes-and-software/06-package-management.md) | Packages, repositories, dependencies, updates and package-manager differences. |
+| [ ] | [01 — Users and Account Management](04-users-processes-and-software/01-users-and-account-management.md) | User accounts, login identity, UID, home directories, root and basic account tools. |
+| [ ] | [02 — Groups and Membership](04-users-processes-and-software/02-groups-and-membership.md) | GID, primary and supplementary groups, membership and group administration. |
+| [ ] | [03 — Permissions and Ownership](04-users-processes-and-software/03-permissions-and-ownership.md) | Owner/group/others, file and directory permissions, symbolic/numeric modes and ownership. |
+| [ ] | [04 — Processes and Monitoring](04-users-processes-and-software/04-processes-and-monitoring.md) | Programs versus processes, PID/PPID, process states and basic inspection. |
+| [ ] | [05 — Signals, Jobs and Priority](04-users-processes-and-software/05-signals-jobs-and-priority.md) | Signals, graceful termination, foreground/background jobs and process priority. |
+| [ ] | [06 — Package Management](04-users-processes-and-software/06-package-management.md) | Packages, repositories, dependencies, APT/dpkg and other distribution package managers. |
 
 **Dependency chain:** Learn a user and UID before groups and GIDs. Learn files, directories and group ownership before permissions. Learn what a process and PID are before signals and priority. Learn distribution families before package-manager examples.
 
