@@ -117,7 +117,7 @@ Preview both patterns with printf before using them.
 
 ## 8. Next Step
 
-Level 02 is complete. Continue to [Level 03 — Files and Text Processing](../03-files-and-text-processing/01-file-types-and-reading-content.md) when that lesson is published.
+Level 02 is complete. Continue to [Level 03 — Files and Text Processing](../03-files-and-text-processing/01-file-types-and-reading-content.md).
 
 ## 9. References
 
