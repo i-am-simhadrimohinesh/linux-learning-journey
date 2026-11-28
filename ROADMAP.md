@@ -237,7 +237,7 @@ Labs are created separately in the root-level labs directory. Complete each lab 
 
 | Done | Lab / project | Prerequisites | Difficulty |
 |---|---|---|---|
-| [ ] | [01 — Build a Linux Workspace](labs/01-build-a-linux-workspace.md) | Levels 01–02 | Beginner |
+| [x] | [01 — Build a Linux Workspace](labs/01-build-a-linux-workspace.md) | Levels 01–02 | Beginner |
 | [ ] | [02 — File Inventory and Archive Utility](labs/02-file-inventory-and-archive-utility.md) | Levels 02–03 | Beginner |
 | [ ] | [03 — User and Permission Management](labs/03-user-and-permission-management.md) | Level 04 | Intermediate |
 | [ ] | [04 — Process and Service Investigation](labs/04-process-and-service-investigation.md) | Levels 04 and 07 | Intermediate |

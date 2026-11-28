@@ -5,16 +5,14 @@ A practical, beginner-friendly Linux learning path with **54 focused lessons**, 
 This is one universal, role-neutral journey for software development, DevOps, cloud, cybersecurity, AI/ML, networking, data engineering and system administration.
 
 ## Start here
-
 1. Read the [Learning Roadmap](ROADMAP.md).
 2. Begin with [Level 01 — Linux Foundations](01-linux-foundations/).
-3. Continue to [Level 02 — Command Line and Filesystem](02-command-line-and-filesystem/).
-4. Follow lessons in order and complete their prerequisites, exercises and mini challenges.
+3. Continue through the nine learning levels in prerequisite order.
+4. Complete the [Practical Labs](labs/) only after their listed prerequisites.
 5. Practise in an isolated Linux environment. Do not experiment with destructive commands on an important system.
 6. Use [Free Linux Learning Resources](LINUX_RESOURCES.md) for extra explanations, labs and official references.
 
 ## Learning path
-
 | Level | Focus | Publication |
 |---|---|---|
 | [01 — Linux Foundations](01-linux-foundations/) | What an OS is, why Linux, distributions, architecture and lab setup | Published |
@@ -27,12 +25,10 @@ This is one universal, role-neutral journey for software development, DevOps, cl
 | [08 — Security and Troubleshooting](08-security-and-troubleshooting/) | Security controls, monitoring, performance and diagnosis | Published |
 | [09 — Kernel, Boot and Virtualization](09-kernel-boot-and-virtualization/) | Boot, kernel interfaces, virtualization and containers | Published |
 
-The roadmap is the source of truth for lesson order, prerequisites and future lesson paths. All nine learning levels are published. Use the roadmap to follow the lessons in prerequisite order and track your own progress.
+All nine learning levels are published. Stage 4 practical labs are being published separately.
 
 ## Standard lesson format
-
 Every lesson uses the same section order:
-
 1. Learning Objective
 2. Concept
 3. How It Works
@@ -46,15 +42,13 @@ Every lesson uses the same section order:
 Lessons stay focused and practical. When a subject needs more space, it is split into smaller lessons rather than expanded into a long chapter.
 
 ## Practice environment and safety
-
 Ubuntu LTS is the default environment for repeatable examples. Distribution-specific differences are identified where they matter.
 
 Use WSL, a virtual machine or a browser-based lab to get started. Use a disposable VM for experiments involving partitions, filesystems, boot settings, firewall rules or system security. Read commands before running them and understand why elevated privileges are needed.
 
 ## Progress
-
 - [x] Stage 2 — Core repository documentation
 - [x] Stage 3 — Learning lessons (Levels 01–09 published)
-- [ ] Stage 4 — Practical labs and projects
+- [ ] Stage 4 — Practical labs and projects (1 of 8 published)
 
 See [ROADMAP.md](ROADMAP.md) for the complete sequence and [LINUX_RESOURCES.md](LINUX_RESOURCES.md) for carefully selected free resources.
