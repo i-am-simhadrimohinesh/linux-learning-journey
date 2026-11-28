@@ -5,15 +5,15 @@
 
 ## 1. Learning Objective
 
-Use \`sed\` to select lines and make simple text substitutions without manually editing the original file.
+Use `sed` to select lines and make simple text substitutions without manually editing the original file.
 
 ## 2. Concept
 
-\`sed\` is a **stream editor**. It reads text, applies editing instructions and writes the result.
+`sed` is a **stream editor**. It reads text, applies editing instructions and writes the result.
 
 A common use is replacing text. You can also print selected lines or remove lines from the output.
 
-By default, \`sed\` writes transformed text to standard output. This makes it useful in pipelines and allows you to save a new copy without changing the original.
+By default, `sed` writes transformed text to standard output. This makes it useful in pipelines and allows you to save a new copy without changing the original.
 
 ## 3. How It Works
 
@@ -23,11 +23,11 @@ A common substitution has this form:
 s/old/new/
 ~~~
 
-- \`s\` means substitute.
-- \`old\` is the pattern to find.
-- \`new\` is the replacement text.
+- `s` means substitute.
+- `old` is the pattern to find.
+- `new` is the replacement text.
 
-By default, a substitution replaces the first match on each line. Add \`g\` to replace every match on a line.
+By default, a substitution replaces the first match on each line. Add `g` to replace every match on a line.
 
 ## 4. Commands / Examples
 
@@ -75,9 +75,9 @@ Avoid in-place editing until you are comfortable with the pattern and have a bac
 
 ## 5. Try It Yourself
 
-1. Create a text file with repeated occurrences of the word \`pending\`.
-2. Use \`sed\` to replace \`pending\` with \`complete\`.
-3. Use the \`g\` flag to replace every occurrence on each line.
+1. Create a text file with repeated occurrences of the word `pending`.
+2. Use `sed` to replace `pending` with `complete`.
+3. Use the `g` flag to replace every occurrence on each line.
 4. Print only a selected range of lines.
 5. Save the transformed output to a new file and compare it with the original.
 
@@ -91,14 +91,14 @@ environment=development
 owner=linux-team
 ~~~
 
-Produce a second file where every occurrence of \`development\` becomes \`test\`. Keep the original file unchanged.
+Produce a second file where every occurrence of `development` becomes `test`. Keep the original file unchanged.
 
 ## 7. Quick Recap
 
-- \`sed\` transforms text as it reads it.
-- The substitution form is \`s/old/new/\`.
-- The \`g\` flag replaces every match on a line.
-- \`-n\` with \`p\` prints selected lines.
+- `sed` transforms text as it reads it.
+- The substitution form is `s/old/new/`.
+- The `g` flag replaces every match on a line.
+- `-n` with `p` prints selected lines.
 - Redirect output to a new file when practising transformations.
 
 ## 8. Next Step
