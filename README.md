@@ -25,7 +25,7 @@ This is one universal, role-neutral journey for software development, DevOps, cl
 | [08 — Security and Troubleshooting](08-security-and-troubleshooting/) | Security controls, monitoring, performance and diagnosis | Published |
 | [09 — Kernel, Boot and Virtualization](09-kernel-boot-and-virtualization/) | Boot, kernel interfaces, virtualization and containers | Published |
 
-All nine learning levels are published. Stage 4 practical labs are being published separately.
+All nine learning levels and all eight practical labs are published. The repository is ready to follow from the first lesson through the final hands-on scenario.
 
 ## Standard lesson format
 Every lesson uses the same section order:
@@ -49,6 +49,6 @@ Use WSL, a virtual machine or a browser-based lab to get started. Use a disposab
 ## Progress
 - [x] Stage 2 — Core repository documentation
 - [x] Stage 3 — Learning lessons (Levels 01–09 published)
-- [ ] Stage 4 — Practical labs and projects (8 of 8 published)
+- [x] Stage 4 — Practical labs and projects (8 of 8 published)
 
 See [ROADMAP.md](ROADMAP.md) for the complete sequence and [LINUX_RESOURCES.md](LINUX_RESOURCES.md) for carefully selected free resources.
