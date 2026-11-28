@@ -5,17 +5,17 @@
 
 ## 1. Learning Objective
 
-Understand records and fields and use \`awk\` to select columns and create simple text reports.
+Understand records and fields and use `awk` to select columns and create simple text reports.
 
 ## 2. Concept
 
-\`awk\` is a text-processing language designed for working with structured, line-oriented data.
+`awk` is a text-processing language designed for working with structured, line-oriented data.
 
 It is especially useful when each line contains fields separated by spaces, tabs or another delimiter.
 
 - A **record** is usually one input line.
 - A **field** is one piece of data within that record.
-- \`$1\` means the first field, \`$2\` the second, and \`$0\` the entire line.
+- `$1` means the first field, `$2` the second, and `$0` the entire line.
 
 ## 3. How It Works
 
@@ -29,7 +29,7 @@ For each input record, awk checks the pattern. When it matches, awk performs the
 
 When no pattern is supplied, the action runs for every record.
 
-By default, awk splits fields on whitespace. Use \`-F\` to specify another field separator.
+By default, awk splits fields on whitespace. Use `-F` to specify another field separator.
 
 ## 4. Commands / Examples
 
@@ -67,11 +67,11 @@ awk '{print NR, $0}' team.txt
 
 | Awk item | Meaning |
 |---|---|
-| \`$0\` | Entire current record. |
-| \`$1\`, \`$2\` | First and second fields. |
-| \`NF\` | Number of fields in the current record. |
-| \`NR\` | Current record number. |
-| \`-F ','\` | Use comma as the field separator. |
+| `$0` | Entire current record. |
+| `$1`, `$2` | First and second fields. |
+| `NF` | Number of fields in the current record. |
+| `NR` | Current record number. |
+| `-F ','` | Use comma as the field separator. |
 
 These examples use simple delimited data. Complex CSV with quoted commas needs a CSV-aware tool.
 
@@ -81,7 +81,7 @@ These examples use simple delimited data. Complex CSV with quoted commas needs a
 2. Print only the names.
 3. Print the name and city fields.
 4. Add line numbers to every record.
-5. Use \`NF\` to print the number of fields in each line.
+5. Use `NF` to print the number of fields in each line.
 
 ## 6. Mini Challenge
 
@@ -91,10 +91,10 @@ Use awk to print only the item and quantity. Then print the record number and fu
 
 ## 7. Quick Recap
 
-- \`awk\` processes records and fields.
-- \`$0\` is the whole line; \`$1\`, \`$2\` and so on are fields.
-- \`-F\` sets a field separator.
-- \`NR\` counts records and \`NF\` counts fields.
+- `awk` processes records and fields.
+- `$0` is the whole line; `$1`, `$2` and so on are fields.
+- `-F` sets a field separator.
+- `NR` counts records and `NF` counts fields.
 - Use a CSV-aware parser for complex CSV files.
 
 ## 8. Next Step
