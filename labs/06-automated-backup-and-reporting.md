@@ -147,7 +147,13 @@ mkdir -p -- "$DEST_INPUT" || {
 }
 DEST=$(cd -- "$DEST_INPUT" && pwd -P) || exit 1
 
-# Prevent placing the backup inside the directory being archived.
+# The destination must be separate from the source directory.
+if [[ "$DEST" == "$SOURCE" ]]; then
+    printf 'Error: backup destination must be outside the source directory\n' >&2
+    exit 1
+fi
+
+# Prevent placing the backup inside a subdirectory of the source.
 case "$DEST/" in
     "$SOURCE/"*)
         printf 'Error: backup destination must not be inside the source\n' >&2
@@ -186,7 +192,7 @@ if ! mv -- "$TEMP" "$ARCHIVE"; then
     exit 4
 fi
 
-CHECKSUM=$(sha256sum "$ARCHIVE") || exit 5
+CHECKSUM=$(sha256sum -- "$ARCHIVE" | awk '{print $1}') || exit 5
 FILE_COUNT=$(find "$SOURCE" -type f | wc -l)
 
 {
@@ -233,7 +239,7 @@ Open the newest report using its displayed filename:
 cat "$HOME/linux-practice/backup-lab/backups/"*.report.txt
 ~~~
 
-Verify the checksum file content recorded in the report against the archive. The checksum line contains both the digest and archive path; you can independently calculate it with:
+Verify the checksum file content recorded in the report against the archive. The checksum line contains the SHA-256 digest. You can independently calculate it with:
 
 ~~~bash
 sha256sum "$HOME/linux-practice/backup-lab/backups/"*.tar.gz
@@ -267,7 +273,7 @@ Again, no output means no differences were found.
 1. Add two more files, including one in a nested directory. Run the script again and confirm the report's file count increases.
 2. Run the script with an alternate source and destination, both created under backup-lab. Confirm the archive contains the alternate source directory.
 3. Pass a source path that does not exist. Confirm the script exits with an error rather than creating an empty backup.
-4. Try setting the destination to a directory inside the source. Confirm the script refuses this unsafe layout.
+4. Try setting the destination to the source directory itself, then to a subdirectory inside the source. Confirm the script refuses both unsafe layouts.
 5. Change one file after creating an archive. Restore the archive to a new directory and compare it with the changed source. Explain why a difference is expected.
 6. Inspect the script and explain the purpose of the temporary archive, verification step, exit codes and cleanup trap.
 
