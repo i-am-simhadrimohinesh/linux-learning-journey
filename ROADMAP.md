@@ -1,6 +1,6 @@
 # Linux Learning Roadmap
 
-A single prerequisite-based path from beginner foundations to advanced Linux fundamentals. Complete lessons in order unless a lesson explicitly says otherwise.
+A single prerequisite-based path from beginner foundations to advanced Linux fundamentals, with 54 focused lessons. Complete lessons in order unless a lesson explicitly says otherwise.
 
 ## How to use this roadmap
 
@@ -90,14 +90,16 @@ This is a representative selection, not every available distribution. The lesson
 
 | Done | Lesson | What you will learn |
 |---|---|---|
-| [ ] | [01 — File Types and Reading Content](03-files-and-text-processing/01-file-types-and-reading-content.md) | Common file types and how to inspect and read text files. |
-| [ ] | [02 — Streams, Redirection and Pipelines](03-files-and-text-processing/02-streams-redirection-and-pipelines.md) | Standard input/output/error, redirection, pipes, tee and command chaining. |
-| [ ] | [03 — Searching Files and Content](03-files-and-text-processing/03-searching-files-and-content.md) | Find files and search for matching content. |
-| [ ] | [04 — Basic Text Processing](03-files-and-text-processing/04-basic-text-processing.md) | Count, sort, select and transform text with common utilities. |
-| [ ] | [05 — Regular Expressions and Stream Editors](03-files-and-text-processing/05-regular-expressions-and-stream-editors.md) | Regular-expression foundations, then introductory sed and awk patterns. |
-| [ ] | [06 — Archives, Compression and Checksums](03-files-and-text-processing/06-archives-compression-and-checksums.md) | Create and extract archives, compress data and verify file integrity. |
+| [ ] | [01 — File Types and Reading Content](03-files-and-text-processing/01-file-types-and-reading-content.md) | Recognize common file types and inspect/read text safely. |
+| [ ] | [02 — Streams, Redirection and Pipelines](03-files-and-text-processing/02-streams-redirection-and-pipelines.md) | Understand stdin, stdout, stderr, redirection, pipes and tee. |
+| [ ] | [03 — Searching Files and Content](03-files-and-text-processing/03-searching-files-and-content.md) | Find paths and search text using find and grep. |
+| [ ] | [04 — Basic Text Processing](03-files-and-text-processing/04-basic-text-processing.md) | Count, sort, select and transform simple text and delimited data. |
+| [ ] | [05 — Regular Expression Fundamentals](03-files-and-text-processing/05-regular-expression-fundamentals.md) | Understand patterns, character classes, anchors and repetition. |
+| [ ] | [06 — Text Transformation with sed](03-files-and-text-processing/06-text-transformation-with-sed.md) | Select lines and perform simple stream substitutions safely. |
+| [ ] | [07 — Field-Based Processing with awk](03-files-and-text-processing/07-field-based-processing-with-awk.md) | Work with records, fields and simple reports. |
+| [ ] | [08 — Archives, Compression and Checksums](03-files-and-text-processing/08-archives-compression-and-checksums.md) | Create/extract archives, compress data and verify integrity. |
 
-**Dependency chain:** Understand files and reading before redirecting content. Learn individual commands before connecting them with pipes. Learn basic search and text structure before regular expressions, sed and awk.
+**Dependency chain:** Understand file types and reading before redirecting content. Learn command output and pipelines before searching and combining utilities. Learn simple search before regular expressions. Learn regular-expression basics before using them in sed. Learn text fields and delimiters before awk. Learn all required file and command basics before archiving and checksums.
 
 **Checkpoint:** Find a file, search its contents, process matching lines and create an archive.
 
