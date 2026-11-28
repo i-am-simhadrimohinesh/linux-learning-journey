@@ -201,6 +201,8 @@ else
 fi
 ~~~
 
+If the practice key path already exists, stop this exercise at that point. Choose a different filename and replace `linux-lab-ed25519` consistently in the remaining commands; do not overwrite an existing key.
+
 Choose a passphrase when prompted. The command creates:
 - `linux-lab-ed25519`: private key. Keep it secret.
 - `linux-lab-ed25519.pub`: public key. This is the one you can install on the authorized remote account.
