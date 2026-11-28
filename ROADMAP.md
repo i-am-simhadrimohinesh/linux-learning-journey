@@ -241,7 +241,7 @@ Labs are created separately in the root-level labs directory. Complete each lab 
 | [x] | [02 — File Inventory and Archive Utility](labs/02-file-inventory-and-archive-utility.md) | Levels 02–03 | Beginner |
 | [x] | [03 — User and Permission Management](labs/03-user-and-permission-management.md) | Level 04 | Intermediate |
 | [x] | [04 — Process and Service Investigation](labs/04-process-and-service-investigation.md) | Levels 04 and 07 | Intermediate |
-| [ ] | [05 — Network and Remote Access Lab](labs/05-network-and-remote-access.md) | Level 06 | Intermediate |
+| [x] | [05 — Network and Remote Access Lab](labs/05-network-and-remote-access.md) | Level 06 | Intermediate |
 | [ ] | [06 — Automated Backup and Reporting](labs/06-automated-backup-and-reporting.md) | Levels 03, 05 and 07 | Intermediate |
 | [ ] | [07 — Linux Server Health-check Utility](labs/07-linux-server-health-check.md) | Levels 05–08 | Advanced |
 | [ ] | [08 — Server Security and Troubleshooting Scenario](labs/08-server-security-and-troubleshooting.md) | Levels 04, 06, 07 and 08 | Advanced |
