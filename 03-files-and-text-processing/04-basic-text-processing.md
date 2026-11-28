@@ -24,13 +24,13 @@ These tools are often combined with pipelines.
 
 Each utility performs one focused task:
 
-- \`wc\` counts lines, words or bytes.
-- \`sort\` orders lines.
-- \`uniq\` removes or counts adjacent duplicate lines, so sorting first is often important.
-- \`cut\` selects characters or delimiter-separated fields.
-- \`tr\` translates or deletes individual characters.
+- `wc` counts lines, words or bytes.
+- `sort` orders lines.
+- `uniq` removes or counts adjacent duplicate lines, so sorting first is often important.
+- `cut` selects characters or delimiter-separated fields.
+- `tr` translates or deletes individual characters.
 
-These are line-oriented tools. They are useful for simple text and basic delimited files, but \`cut\` is not a full CSV parser for files with quoted commas or embedded newlines.
+These are line-oriented tools. They are useful for simple text and basic delimited files, but `cut` is not a full CSV parser for files with quoted commas or embedded newlines.
 
 ## 4. Commands / Examples
 
@@ -75,21 +75,21 @@ printf 'linux commands\n' | tr 'a-z' 'A-Z'
 
 | Command | What it does |
 |---|---|
-| \`wc -l\` | Counts lines. |
-| \`wc -w\` | Counts words. |
-| \`sort\` | Sorts lines. |
-| \`uniq -c\` | Counts adjacent repeated lines. |
-| \`cut -d ',' -f 1\` | Selects the first comma-delimited field. |
-| \`tr 'a-z' 'A-Z'\` | Converts lowercase ASCII letters to uppercase. |
+| `wc -l` | Counts lines. |
+| `wc -w` | Counts words. |
+| `sort` | Sorts lines. |
+| `uniq -c` | Counts adjacent repeated lines. |
+| `cut -d ',' -f 1` | Selects the first comma-delimited field. |
+| `tr 'a-z' 'A-Z'` | Converts lowercase ASCII letters to uppercase. |
 
 ## 5. Try It Yourself
 
 1. Create a file containing at least six fruit names, including duplicates.
 2. Count its lines.
 3. Sort the names.
-4. Use \`sort\` and \`uniq -c\` to count each fruit.
+4. Use `sort` and `uniq -c` to count each fruit.
 5. Create a simple comma-separated file with name, role and city fields.
-6. Use \`cut\` to print only the name and city.
+6. Use `cut` to print only the name and city.
 
 ## 6. Mini Challenge
 
@@ -99,11 +99,11 @@ Use a pipeline rather than editing the file manually.
 
 ## 7. Quick Recap
 
-- \`wc\` counts text.
-- \`sort\` orders lines.
-- \`uniq\` works on adjacent repeated lines; sort first to group them.
-- \`cut\` selects simple delimited fields.
-- \`tr\` transforms individual characters.
+- `wc` counts text.
+- `sort` orders lines.
+- `uniq` works on adjacent repeated lines; sort first to group them.
+- `cut` selects simple delimited fields.
+- `tr` transforms individual characters.
 - Simple command-line field tools are not full CSV parsers.
 
 ## 8. Next Step
