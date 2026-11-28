@@ -62,15 +62,15 @@ df -h "$LAB"
 
 ## 4. Incident A — Investigate a file permission problem
 
-Simulate an application account being unable to read its configuration by removing read permission for group and others:
+Simulate a read-permission failure for your current non-root user by removing all permissions from the practice file:
 
 ~~~bash
-chmod 600 "$LAB/app/config/app.conf"
+chmod 000 "$LAB/app/config/app.conf"
 stat "$LAB/app/config/app.conf"
 ls -l "$LAB/app/config/app.conf"
 ~~~
 
-The file owner should still be able to read the file. Inspect your identity and groups:
+Inspect your identity and groups:
 
 ~~~bash
 id
@@ -84,15 +84,17 @@ Try reading the file as your current user:
 cat "$LAB/app/config/app.conf"
 ~~~
 
+The read should fail with “Permission denied” when you are not running as root. Root can bypass ordinary file permission checks, so if your shell is root, use a normal unprivileged account for this exercise.
+
 **Think before changing anything:** Who owns the file? Which permission bits are set? Is this a file or directory access problem? Which identity is actually running the application?
 
-Restore a sensible permission for this practice configuration:
+Restore owner-only access to the practice configuration:
 
 ~~~bash
-chmod 640 "$LAB/app/config/app.conf"
+chmod 600 "$LAB/app/config/app.conf"
 ~~~
 
-This gives the owner read/write access and the group read access, while denying access to others. It is appropriate only if the intended application user belongs to the file's group. Do not assume that 640 is correct for every configuration file.
+The owner can now read and write the file; group and other users have no access. A real application must run under an identity that is authorized to read its configuration. Do not assume that 600 or 640 is correct for every application; choose permissions based on the intended owner, group and access requirements.
 
 Confirm:
 
