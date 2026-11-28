@@ -8,16 +8,17 @@ This is one universal, role-neutral journey for software development, DevOps, cl
 
 1. Read the [Learning Roadmap](ROADMAP.md).
 2. Begin with [Level 01 — Linux Foundations](01-linux-foundations/).
-3. Follow lessons in order and complete their prerequisites, exercises and mini challenges.
-4. Practise in an isolated Linux environment. Do not experiment with destructive commands on an important system.
-5. Use [Free Linux Learning Resources](LINUX_RESOURCES.md) for extra explanations, labs and official references.
+3. Continue to [Level 02 — Command Line and Filesystem](02-command-line-and-filesystem/).
+4. Follow lessons in order and complete their prerequisites, exercises and mini challenges.
+5. Practise in an isolated Linux environment. Do not experiment with destructive commands on an important system.
+6. Use [Free Linux Learning Resources](LINUX_RESOURCES.md) for extra explanations, labs and official references.
 
 ## Learning path
 
 | Level | Focus | Publication |
 |---|---|---|
 | [01 — Linux Foundations](01-linux-foundations/) | What an OS is, why Linux, distributions, architecture and lab setup | Published |
-| [02 — Command Line and Filesystem](02-command-line-and-filesystem/) | Terminal, shell, commands, paths and file operations | Planned |
+| [02 — Command Line and Filesystem](02-command-line-and-filesystem/) | Terminal, shell, commands, paths and file operations | Published |
 | [03 — Files and Text Processing](03-files-and-text-processing/) | Reading, searching, combining and processing text | Planned |
 | [04 — Users, Processes and Software](04-users-processes-and-software/) | Users, groups, permissions, processes and packages | Planned |
 | [05 — Shell Scripting and Automation](05-shell-scripting-and-automation/) | Bash, scripting, debugging and scheduled tasks | Planned |
@@ -53,7 +54,7 @@ Use WSL, a virtual machine or a browser-based lab to get started. Use a disposab
 ## Progress
 
 - [x] Stage 2 — Core repository documentation
-- [ ] Stage 3 — Learning lessons (Level 01 published; remaining levels planned)
+- [ ] Stage 3 — Learning lessons (Levels 01–02 published; remaining levels planned)
 - [ ] Stage 4 — Practical labs and projects
 
 See [ROADMAP.md](ROADMAP.md) for the complete sequence and [LINUX_RESOURCES.md](LINUX_RESOURCES.md) for carefully selected free resources.
