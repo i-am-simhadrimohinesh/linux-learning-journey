@@ -133,8 +133,8 @@ Add the script below:
 set -u
 set -o pipefail
 
-SOURCE_INPUT=\${1:-"$HOME/linux-practice/backup-lab/source"}
-DEST_INPUT=\${2:-"$HOME/linux-practice/backup-lab/backups"}
+SOURCE_INPUT=${1:-"$HOME/linux-practice/backup-lab/source"}
+DEST_INPUT=${2:-"$HOME/linux-practice/backup-lab/backups"}
 
 if [[ ! -d "$SOURCE_INPUT" ]]; then
     printf 'Error: source directory does not exist: %s\n' "$SOURCE_INPUT" >&2
