@@ -167,11 +167,11 @@ Do not schedule a script that changes or deletes important data.
 
 ## 8. Next Step
 
-Level 05 is complete. Continue to the [Learning Roadmap](../ROADMAP.md) and choose Level 06 when its lessons are published.
+Level 05 is complete. Continue to [Level 06 — Networking and Remote Access](../06-networking-and-remote-access/01-network-fundamentals.md).
 
 ## 9. References
 
 - [GNU Bash Manual](https://www.gnu.org/software/bash/manual/bash.html)
-- [Ubuntu Server — Run scripts with cron](https://ubuntu.com/server/docs/reference/backups/)
+- [Ubuntu Server — Back up using shell scripts (includes a cron example)](https://ubuntu.com/server/docs/backups-shell-scripts/)
 - [Ubuntu manpage — at, atq and atrm](https://manpages.ubuntu.com/manpages/noble/en/man1/at.1.html)
 - [Ubuntu — Automatic updates and systemd timers](https://ubuntu.com/server/docs/how-to/software/automatic-updates/)
