@@ -189,7 +189,16 @@ Never display, paste or upload a private key. Files ending in `.pub` are public 
 Only do this if you have access to a second Linux system you are authorized to connect to. Create a new key with a dedicated filename so you do not overwrite an existing default key:
 
 ~~~bash
-ssh-keygen -t ed25519 -f "$HOME/.ssh/linux-lab-ed25519" -C "linux-learning-lab"
+KEY="$HOME/.ssh/linux-lab-ed25519"
+
+if ! command -v ssh-keygen >/dev/null 2>&1; then
+    printf 'ssh-keygen is not available; skip this optional exercise.\\n'
+elif [[ -e "$KEY" || -e "$KEY.pub" ]]; then
+    printf 'Practice key path already exists. Inspect it and choose a different filename; do not overwrite it.\\n'
+else
+    mkdir -p "$HOME/.ssh" &&
+        ssh-keygen -t ed25519 -f "$KEY" -C "linux-learning-lab"
+fi
 ~~~
 
 Choose a passphrase when prompted. The command creates:
