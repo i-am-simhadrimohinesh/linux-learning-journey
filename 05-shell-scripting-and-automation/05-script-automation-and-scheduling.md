@@ -99,7 +99,7 @@ Common fields:
 Schedule a harmless command to append a timestamp to a file inside your own practice directory. The `printf` command inserts your actual home-directory path into the queued command:
 
 ~~~bash
-printf 'date >> "%s/bash-practice/at-practice.log"\\n' "$HOME" | at now + 2 minutes
+printf 'date >> "%s/bash-practice/at-practice.log"\n' "$HOME" | at now + 2 minutes
 ~~~
 
 List pending jobs:
