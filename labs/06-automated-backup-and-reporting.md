@@ -131,20 +131,23 @@ Add the script below:
 # Usage: backup.sh [source-directory] [backup-directory]
 
 set -u
+set -o pipefail
 
-SOURCE_INPUT=${1:-"$HOME/linux-practice/backup-lab/source"}
-DEST_INPUT=${2:-"$HOME/linux-practice/backup-lab/backups"}
+SOURCE_INPUT=\${1:-"$HOME/linux-practice/backup-lab/source"}
+DEST_INPUT=\${2:-"$HOME/linux-practice/backup-lab/backups"}
 
 if [[ ! -d "$SOURCE_INPUT" ]]; then
     printf 'Error: source directory does not exist: %s\n' "$SOURCE_INPUT" >&2
     exit 1
 fi
 
-SOURCE=$(cd -- "$SOURCE_INPUT" && pwd -P) || exit 1
-mkdir -p -- "$DEST_INPUT" || {
-    printf 'Error: could not create backup directory\n' >&2
+if [[ ! -d "$DEST_INPUT" ]]; then
+    printf 'Error: backup destination must already exist: %s\n' "$DEST_INPUT" >&2
+    printf 'Create and inspect the destination directory before running the backup.\n' >&2
     exit 1
-}
+fi
+
+SOURCE=$(cd -- "$SOURCE_INPUT" && pwd -P) || exit 1
 DEST=$(cd -- "$DEST_INPUT" && pwd -P) || exit 1
 
 # The destination must be separate from the source directory.
@@ -271,7 +274,7 @@ Again, no output means no differences were found.
 ## 8. Exercises
 
 1. Add two more files, including one in a nested directory. Run the script again and confirm the report's file count increases.
-2. Run the script with an alternate source and destination, both created under backup-lab. Confirm the archive contains the alternate source directory.
+2. Create an alternate source directory and an existing, separate destination directory under backup-lab. Run the script with both paths as arguments. Confirm the archive contains the alternate source directory. The script deliberately requires the destination to exist already, so it can reject a destination inside the source without creating that directory there.
 3. Pass a source path that does not exist. Confirm the script exits with an error rather than creating an empty backup.
 4. Try setting the destination to the source directory itself, then to a subdirectory inside the source. Confirm the script refuses both unsafe layouts.
 5. Change one file after creating an archive. Restore the archive to a new directory and compare it with the changed source. Explain why a difference is expected.
