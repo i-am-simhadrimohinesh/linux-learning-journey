@@ -54,11 +54,21 @@ ssh -V
 
 ### Create an Ed25519 key pair
 
+First check whether the default key files already exist:
+
+~~~bash
+ls -l ~/.ssh/id_ed25519 ~/.ssh/id_ed25519.pub
+~~~
+
+If either file exists, do not overwrite it. Choose a different filename for this lab by using the `-f` option (for example, `-f ~/.ssh/linux-learning-lab_ed25519`) and use that same key path in the later `ssh-copy-id`, `ssh -i`, `ssh-add` and permission commands.
+
+If the default key files do not exist, create the key pair:
+
 ~~~bash
 ssh-keygen -t ed25519 -C "linux-learning-lab"
 ~~~
 
-Accept the default file location unless you have a reason to use another one. Set a passphrase when prompted.
+Accept the default file location and set a passphrase when prompted.
 
 By default:
 
@@ -76,7 +86,7 @@ Never paste, upload or share the contents of `id_ed25519`.
 ### Copy your public key to an authorized account
 
 ~~~bash
-ssh-copy-id username@server-address
+ssh-copy-id -i ~/.ssh/id_ed25519.pub username@server-address
 ~~~
 
 Replace both placeholders with the account and host you were explicitly authorized to access. This command normally asks for the remote account's password once so it can add your public key to `authorized_keys`.
