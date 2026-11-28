@@ -132,9 +132,16 @@ Create a script that accepts a number stored in a variable and reports whether i
 - Equal to 10.
 - Greater than 10.
 
-Then use a loop to print the numbers from 1 up to the supplied number.
+Read the value with `read -r` and validate it before using it in arithmetic. For a simple non-negative whole number, this check rejects empty input, letters and other characters:
 
-Test the script with at least three different values, including 10.
+~~~bash
+if [[ ! "$number" =~ ^[0-9]+$ ]]; then
+    printf 'Enter a non-negative whole number.\\n' >&2
+    exit 1
+fi
+~~~
+
+Then use a loop to print the numbers from 1 up to the supplied number. Test the script with at least three different values, including 10, and also try invalid input.
 
 ## 7. Quick Recap
 
