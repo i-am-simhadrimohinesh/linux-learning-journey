@@ -163,7 +163,7 @@ Then explain why the same commands should not be copied directly to Fedora or Ar
 
 ## 8. Next Step
 
-Level 04 is complete. Continue to [Level 05 — Shell Scripting and Automation](../05-shell-scripting-and-automation/01-shell-environment-and-variables.md) when that lesson is published.
+Level 04 is complete. Continue to [Level 05 — Shell Scripting and Automation](../05-shell-scripting-and-automation/01-shell-environment-and-variables.md).
 
 ## 9. References
 
