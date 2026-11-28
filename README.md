@@ -25,9 +25,9 @@ This is one universal, role-neutral journey for software development, DevOps, cl
 | [06 — Networking and Remote Access](06-networking-and-remote-access/) | Network fundamentals, connectivity and SSH | Published |
 | [07 — Storage and System Operations](07-storage-and-system-operations/) | Disks, filesystems, services, logs and backups | Published |
 | [08 — Security and Troubleshooting](08-security-and-troubleshooting/) | Security controls, monitoring, performance and diagnosis | Published |
-| [09 — Kernel, Boot and Virtualization](09-kernel-boot-and-virtualization/) | Boot, kernel interfaces, virtualization and containers | Planned |
+| [09 — Kernel, Boot and Virtualization](09-kernel-boot-and-virtualization/) | Boot, kernel interfaces, virtualization and containers | Published |
 
-The roadmap is the source of truth for lesson order, prerequisites and future lesson paths. Lessons are published progressively; a planned link becomes active when its lesson is added.
+The roadmap is the source of truth for lesson order, prerequisites and future lesson paths. All nine learning levels are published. Use the roadmap to follow the lessons in prerequisite order and track your own progress.
 
 ## Standard lesson format
 
@@ -54,7 +54,7 @@ Use WSL, a virtual machine or a browser-based lab to get started. Use a disposab
 ## Progress
 
 - [x] Stage 2 — Core repository documentation
-- [ ] Stage 3 — Learning lessons (Levels 01–08 published; remaining levels planned)
+- [x] Stage 3 — Learning lessons (Levels 01–09 published)
 - [ ] Stage 4 — Practical labs and projects
 
 See [ROADMAP.md](ROADMAP.md) for the complete sequence and [LINUX_RESOURCES.md](LINUX_RESOURCES.md) for carefully selected free resources.
