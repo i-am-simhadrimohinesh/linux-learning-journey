@@ -197,7 +197,7 @@ A strong answer avoids deleting arbitrary files or restarting services before un
 
 ## 8. Next Step
 
-Level 08 is complete. Continue to the [Learning Roadmap](../ROADMAP.md) and proceed to Level 09 — Kernel, Boot and Virtualization when those lessons are published.
+Level 08 is complete. Continue to [Level 09 — Kernel, Boot and Virtualization](../09-kernel-boot-and-virtualization/01-kernel-fundamentals.md).
 
 ## 9. References
 
