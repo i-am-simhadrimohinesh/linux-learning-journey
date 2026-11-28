@@ -1,6 +1,6 @@
 # Linux Learning Roadmap
 
-A single prerequisite-based path from beginner foundations to advanced Linux fundamentals, with 54 focused lessons. Complete lessons in order unless a lesson explicitly says otherwise.
+A single prerequisite-based path from beginner foundations to advanced Linux fundamentals, with 59 focused lessons. Complete lessons in order unless a lesson explicitly says otherwise.
 
 ## How to use this roadmap
 
@@ -134,13 +134,13 @@ This is a representative selection, not every available distribution. The lesson
 
 | Done | Lesson | What you will learn |
 |---|---|---|
-| [ ] | [01 — Shell Environment and Variables](05-shell-scripting-and-automation/01-shell-environment-and-variables.md) | Shell startup basics, variables, environment variables, PATH, export and exit status. |
-| [ ] | [02 — Bash Script Fundamentals](05-shell-scripting-and-automation/02-bash-script-fundamentals.md) | Script structure, shebang, execution, quoting, input/output and arguments. |
-| [ ] | [03 — Conditions, Loops and Tests](05-shell-scripting-and-automation/03-conditions-loops-and-tests.md) | Test expressions, if, case, for and while. |
-| [ ] | [04 — Functions, Arguments and Debugging](05-shell-scripting-and-automation/04-functions-arguments-and-debugging.md) | Functions, positional parameters, return/exit codes, tracing and error handling. |
-| [ ] | [05 — Script Automation and Scheduling](05-shell-scripting-and-automation/05-script-automation-and-scheduling.md) | Reusable scripts, cron, at, logs, permissions and scheduled execution. |
+| [ ] | [01 — Shell Environment and Variables](05-shell-scripting-and-automation/01-shell-environment-and-variables.md) | Shell versus environment variables, PATH, export and Bash startup files. |
+| [ ] | [02 — Bash Script Fundamentals](05-shell-scripting-and-automation/02-bash-script-fundamentals.md) | Shebang, script files, execution, quoting, input/output and exit status. |
+| [ ] | [03 — Conditions, Loops and Tests](05-shell-scripting-and-automation/03-conditions-loops-and-tests.md) | Test results, if/case, file and string checks, for and while loops. |
+| [ ] | [04 — Functions, Arguments and Debugging](05-shell-scripting-and-automation/04-functions-arguments-and-debugging.md) | Positional parameters, safe argument handling, functions, return codes and debugging. |
+| [ ] | [05 — Script Automation and Scheduling](05-shell-scripting-and-automation/05-script-automation-and-scheduling.md) | Prepare reliable scripts for cron and one-time at jobs; logging and schedule checks. |
 
-**Dependency chain:** Learn commands, streams, variables and exit statuses before scripting. Learn script structure before conditions and loops. Learn functions and error handling before scheduling scripts.
+**Dependency chain:** Shell basics and command execution come first. Learn shell variables and environment inheritance before script files. Learn scripts, quoting and exit statuses before conditions and loops. Learn arguments, functions and debugging before scheduling. Keep cron and at examples until the script being scheduled is already tested. systemd timers are introduced later with systemd in Level 07.
 
 **Checkpoint:** Write a script that accepts input, checks a condition, prints a result and returns a useful exit status.
 

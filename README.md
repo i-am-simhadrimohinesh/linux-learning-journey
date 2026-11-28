@@ -1,6 +1,6 @@
 # Linux Learning Journey
 
-A practical, beginner-friendly Linux learning path with **54 focused lessons**, progressing from a short operating-system introduction to advanced Linux fundamentals.
+A practical, beginner-friendly Linux learning path with **59 focused lessons**, progressing from a short operating-system introduction to advanced Linux fundamentals.
 
 This is one universal, role-neutral journey for software development, DevOps, cloud, cybersecurity, AI/ML, networking, data engineering and system administration.
 
@@ -21,7 +21,7 @@ This is one universal, role-neutral journey for software development, DevOps, cl
 | [02 — Command Line and Filesystem](02-command-line-and-filesystem/) | Terminal, shell, commands, paths and file operations | Published |
 | [03 — Files and Text Processing](03-files-and-text-processing/) | Reading, searching, combining and processing text | Published |
 | [04 — Users, Processes and Software](04-users-processes-and-software/) | Users, groups, permissions, processes and packages | Published |
-| [05 — Shell Scripting and Automation](05-shell-scripting-and-automation/) | Bash, scripting, debugging and scheduled tasks | Planned |
+| [05 — Shell Scripting and Automation](05-shell-scripting-and-automation/) | Bash, scripting, debugging and scheduled tasks | Published |
 | [06 — Networking and Remote Access](06-networking-and-remote-access/) | Network fundamentals, connectivity and SSH | Planned |
 | [07 — Storage and System Operations](07-storage-and-system-operations/) | Disks, filesystems, services, logs and backups | Planned |
 | [08 — Security and Troubleshooting](08-security-and-troubleshooting/) | Security controls, monitoring, performance and diagnosis | Planned |
@@ -54,7 +54,7 @@ Use WSL, a virtual machine or a browser-based lab to get started. Use a disposab
 ## Progress
 
 - [x] Stage 2 — Core repository documentation
-- [ ] Stage 3 — Learning lessons (Levels 01–04 published; remaining levels planned)
+- [ ] Stage 3 — Learning lessons (Levels 01–05 published; remaining levels planned)
 - [ ] Stage 4 — Practical labs and projects
 
 See [ROADMAP.md](ROADMAP.md) for the complete sequence and [LINUX_RESOURCES.md](LINUX_RESOURCES.md) for carefully selected free resources.
