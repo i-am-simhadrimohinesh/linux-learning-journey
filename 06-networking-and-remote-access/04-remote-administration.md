@@ -215,7 +215,7 @@ Then explain why the SSH client alias helps but does not replace server authenti
 
 ## 8. Next Step
 
-Level 06 is complete. Continue to the [Learning Roadmap](../ROADMAP.md) and proceed to Level 07 — Storage and System Operations when those lessons are published.
+Level 06 is complete. Continue to [Level 07 — Storage and System Operations](../07-storage-and-system-operations/01-disks-partitions-and-filesystems.md).
 
 ## 9. References
 
