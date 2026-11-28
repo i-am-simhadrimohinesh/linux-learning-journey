@@ -142,6 +142,12 @@ if [[ -e "$REPORT" ]]; then
     exit 1
 fi
 
+# Confirm the report can be created before collecting system information.
+if ! : > "$REPORT"; then
+    printf 'Error: cannot write report file: %s\n' "$REPORT" >&2
+    exit 1
+fi
+
 # Send report content to both the terminal and the report file.
 exec > >(tee "$REPORT") 2>&1
 
