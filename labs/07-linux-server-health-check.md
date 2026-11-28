@@ -236,14 +236,32 @@ section "Listening TCP and UDP Sockets"
 run_if_available ss -tuln
 
 section "Service Manager"
-if command -v systemctl >/dev/null 2>&1 && systemctl is-system-running >/dev/null 2>&1; then
-    printf 'systemd is running.\n'
-    systemctl --failed --no-pager 2>&1 ||
-        printf 'Could not list failed units.\n'
-else
-    printf 'systemd is not available or is not running in this environment.\n'
-fi
+if command -v systemctl >/dev/null 2>&1; then
+    SYSTEM_STATE=$(systemctl is-system-running 2>&1)
+    case "$SYSTEM_STATE" in
+        active)
+            printf 'systemd state: active\n'
+            ;;
+        degraded)
+            printf 'WARNING: systemd is running in a degraded state.\n'
+            ;;
+        *)
+            printf 'systemd state: %s\n' "$SYSTEM_STATE"
+            ;;
+    esac
 
+    case "$SYSTEM_STATE" in
+        active|degraded)
+            systemctl --failed --no-pager 2>&1 ||
+                printf 'Could not list failed units.\n'
+            ;;
+        *)
+            printf 'Failed-unit listing skipped because systemd is not fully active.\n'
+            ;;
+    esac
+else
+    printf 'Not available: systemctl\n'
+fi
 section "Recent System Journal"
 if command -v journalctl >/dev/null 2>&1; then
     journalctl -n 20 --no-pager 2>&1 ||
