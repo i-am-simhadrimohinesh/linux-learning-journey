@@ -169,7 +169,7 @@ Explain why a successful archive creation is not enough to prove that a backup c
 
 ## 8. Next Step
 
-Level 07 is complete. Continue to the [Learning Roadmap](../ROADMAP.md) and proceed to Level 08 — Security and Troubleshooting when those lessons are published.
+Level 07 is complete. Continue to [Level 08 — Security and Troubleshooting](../08-security-and-troubleshooting/01-linux-security-foundations.md).
 
 ## 9. References
 
