@@ -20,7 +20,7 @@ This is one universal, role-neutral journey for software development, DevOps, cl
 | [01 — Linux Foundations](01-linux-foundations/) | What an OS is, why Linux, distributions, architecture and lab setup | Published |
 | [02 — Command Line and Filesystem](02-command-line-and-filesystem/) | Terminal, shell, commands, paths and file operations | Published |
 | [03 — Files and Text Processing](03-files-and-text-processing/) | Reading, searching, combining and processing text | Published |
-| [04 — Users, Processes and Software](04-users-processes-and-software/) | Users, groups, permissions, processes and packages | Planned |
+| [04 — Users, Processes and Software](04-users-processes-and-software/) | Users, groups, permissions, processes and packages | Published |
 | [05 — Shell Scripting and Automation](05-shell-scripting-and-automation/) | Bash, scripting, debugging and scheduled tasks | Planned |
 | [06 — Networking and Remote Access](06-networking-and-remote-access/) | Network fundamentals, connectivity and SSH | Planned |
 | [07 — Storage and System Operations](07-storage-and-system-operations/) | Disks, filesystems, services, logs and backups | Planned |
@@ -54,7 +54,7 @@ Use WSL, a virtual machine or a browser-based lab to get started. Use a disposab
 ## Progress
 
 - [x] Stage 2 — Core repository documentation
-- [ ] Stage 3 — Learning lessons (Levels 01–03 published; remaining levels planned)
+- [ ] Stage 3 — Learning lessons (Levels 01–04 published; remaining levels planned)
 - [ ] Stage 4 — Practical labs and projects
 
 See [ROADMAP.md](ROADMAP.md) for the complete sequence and [LINUX_RESOURCES.md](LINUX_RESOURCES.md) for carefully selected free resources.

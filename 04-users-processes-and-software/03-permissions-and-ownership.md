@@ -78,9 +78,17 @@ ls -l report.txt
 Change permissions using symbolic notation:
 
 ~~~bash
-chmod u+x report.txt
+printf '#!/bin/sh\necho "Script is running"\n' > script.sh
+chmod u+x script.sh
+./script.sh
+~~~
+
+Add and then remove group write access to the report:
+
+~~~bash
+chmod g+w report.txt
 chmod g-w report.txt
-ls -l report.txt
+ls -l report.txt script.sh
 ~~~
 
 Change ownership in a lab where the practice user and group exist:

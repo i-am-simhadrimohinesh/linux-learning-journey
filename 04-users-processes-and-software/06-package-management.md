@@ -64,14 +64,21 @@ sudo apt install tree
 tree --version
 ~~~
 
-List installed package information:
+Check whether the package is already installed:
 
 ~~~bash
-dpkg -l tree
+dpkg -s tree
+~~~
+
+If it is not installed, install it and inspect its files:
+
+~~~bash
+sudo apt install tree
+tree --version
 dpkg -L tree
 ~~~
 
-Remove the package:
+If it was already installed before the exercise, do not remove it. If you installed it specifically for this lesson, you can remove that test installation:
 
 ~~~bash
 sudo apt remove tree
