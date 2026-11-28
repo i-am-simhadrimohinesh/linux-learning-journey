@@ -74,7 +74,7 @@ Edit the current user's entries:
 crontab -e
 ~~~
 
-For a temporary test, add this entry (replace the path with your actual home directory):
+For a temporary test, add this entry. Replace `/home/YOUR_USER` with the actual absolute path shown by `printf '%s\\n' "$HOME"` (some systems use a different home-directory location):
 
 ~~~text
 */5 * * * * /home/YOUR_USER/bash-practice/daily-note.sh
@@ -96,10 +96,10 @@ Common fields:
 
 ### One-time schedule with at
 
-Schedule a harmless command to append a timestamp to a temporary file:
+Schedule a harmless command to append a timestamp to a file inside your own practice directory. The `printf` command inserts your actual home-directory path into the queued command:
 
 ~~~bash
-echo 'date >> /tmp/linux-at-practice.log' | at now + 2 minutes
+printf 'date >> "%s/bash-practice/at-practice.log"\\n' "$HOME" | at now + 2 minutes
 ~~~
 
 List pending jobs:
@@ -111,7 +111,7 @@ atq
 After the job has run, inspect the temporary file:
 
 ~~~bash
-cat /tmp/linux-at-practice.log
+cat "$HOME/bash-practice/at-practice.log"
 ~~~
 
 To remove a pending job, use its job number from `atq`:
